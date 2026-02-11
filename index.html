@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <title>Calculadora de préstamos</title>
+</head>
+
+<body class="d-flex flex-column justify-content-center align-items-center vh-100 bg-primary bg-gradient">
+
+    <div class="card  rounded-4" style="width:35rem;">
+        <div class="card-body p-4">
+
+        
+            <div class="text-center mb-3">
+                <i class="fa-solid fa-building-columns fa-3x text-primary"></i>
+            </div>
+
+            <h4 class="card-title text-center fw-bold mb-1">Calculadora de Préstamos</h4>
+            <p class="text-center text-muted mb-4">Ingresa los datos requeridos</p>
+
+            <div class="input-group mb-3">
+                <input type="text" id="monto" class="form-control" placeholder="Digite el monto">
+            </div>
+
+            <div class="input-group mb-3">
+                <input type="number" id="tasa" class="form-control" placeholder="Digite la tasa de interes anual">
+            </div>
+            <div class="input-group mb-4">
+              <input type="number" id="tiempo" class="form-control" placeholder="Digite el tiempo en meses">
+            </div>
+
+       
+   <button id="btnCalcular" class="btn btn-primary w-100 fw-semibold">
+    Calcular
+</button>
+
+
+            <div id="alertaResultado" class="alert alert-primary text-center mt-3 d-none" role="alert">
+            </div>
+
+
+<p id="resultado" class="text-center fw-bold mt-3"></p>
+
+        </div>
+
+    </div>
+<p class="text-center text-light mt-4 small">
+ Desarrollado por: Alondra Pimentel
+</p>
+
+
+
+<script src="java.js"></script>
+
+
+ 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
